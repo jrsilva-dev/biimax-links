@@ -9,11 +9,10 @@ Página oficial de links e lançamentos do artista musical **Biimax**, desenvolv
 
 ## Preview
 
-### Tema Escuro
-![Preview Dark — Biimax Links](./image/readme-preview-dark.png)
+| Tema Claro | Tema Escuro |
+| :---: | :---: |
+| ![Preview Light — Biimax Links](./image/readme-preview-light.png) | ![Preview Dark — Biimax Links](./image/readme-preview-dark.png) |
 
-### Tema Claro
-![Preview Light — Biimax Links](./image/readme-preview-light.png)
 
 ---
 
